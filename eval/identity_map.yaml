@@ -1,0 +1,8 @@
+# Maps each person's canonical identity (email) to their Slack user ID, so a single
+# user_id (the email) works across both Google Drive (email-native) and Slack
+# (user-ID-native) permission checks. See app/core/identity.py.
+#
+# The synthetic eval data already uses emails as Slack member IDs directly, so this
+# map is empty for that case — a real deployment against live Slack would fill this in
+# per-employee (e.g. from a one-time HR/IT export or an SSO directory sync).
+users: []
